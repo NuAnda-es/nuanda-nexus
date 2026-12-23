@@ -1,5 +1,11 @@
 # Novità di NuAnda Nexus
 
+## 0.7.4 · 23/12/2026
+
+- Doppio clic sul nome del dominio per collegarti.
+- Se il collegamento non riesce, il motivo resta visibile.
+- Se la rubrica è stata ricominciata da vuota, puoi recuperare i siti di prima.
+
 ## 0.7.3 · 23/12/2026
 
 - Su Mac i siti restano accessibili anche dopo gli aggiornamenti.

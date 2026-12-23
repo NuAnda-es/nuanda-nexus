@@ -128,7 +128,13 @@ En català, castellà i italià. El tries quan l'instal·les i el pots canviar d
 
 ## Novetats
 
-**Versió actual: 0.7.3** (23/12/2026). Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 0.7.4** (23/12/2026). Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 0.7.4 · 23/12/2026
+
+- Doble clic al nom del domini per connectar-te.
+- Si la connexió falla, el motiu queda visible.
+- Si vas començar amb una agenda buida, pots recuperar els llocs d’abans.
 
 ### 0.7.3 · 23/12/2026
 
@@ -138,11 +144,6 @@ En català, castellà i italià. El tries quan l'instal·les i el pots canviar d
 ### 0.7.2 · 22/12/2026
 
 - Pots exportar un sol lloc, o només els que triïs, en un fitxer xifrat per obrir-lo amb NuAnda SFTP Bridge o amb Nexus en un altre ordinador.
-
-### 0.7.1 · 22/12/2026
-
-- Fes clic al número de versió, a baix, per cercar actualitzacions.
-- A Windows l'actualització és més segura: si alguna cosa la bloqueja, es conserva la versió anterior.
 
 ## Has trobat un error o vols una funció?
 

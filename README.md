@@ -128,7 +128,13 @@ En español, catalán e italiano. Lo eliges al instalarlo y puedes cambiarlo des
 
 ## Novedades
 
-**Versión actual: 0.7.3** (23/12/2026). Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+**Versión actual: 0.7.4** (23/12/2026). Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+
+### 0.7.4 · 23/12/2026
+
+- Doble clic en el nombre del dominio para conectarte.
+- Si la conexión falla, el motivo queda visible.
+- Si empezaste con una agenda vacía, puedes recuperar los sitios de antes.
 
 ### 0.7.3 · 23/12/2026
 
@@ -138,11 +144,6 @@ En español, catalán e italiano. Lo eliges al instalarlo y puedes cambiarlo des
 ### 0.7.2 · 22/12/2026
 
 - Puedes exportar un solo sitio, o solo los que elijas, en un archivo cifrado para abrirlo con NuAnda SFTP Bridge o con Nexus en otro ordenador.
-
-### 0.7.1 · 22/12/2026
-
-- Haz clic en el número de versión, abajo, para buscar actualizaciones.
-- En Windows la actualización es más segura: si algo la bloquea, se conserva la versión anterior.
 
 ## ¿Has encontrado un error o quieres una función?
 

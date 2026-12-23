@@ -1,5 +1,11 @@
 # Novetats de NuAnda Nexus
 
+## 0.7.4 · 23/12/2026
+
+- Doble clic al nom del domini per connectar-te.
+- Si la connexió falla, el motiu queda visible.
+- Si vas començar amb una agenda buida, pots recuperar els llocs d’abans.
+
 ## 0.7.3 · 23/12/2026
 
 - Al Mac els llocs continuen accessibles també després de les actualitzacions.

@@ -128,7 +128,13 @@ In italiano, spagnolo e catalano. La scegli durante l'installazione e puoi cambi
 
 ## Novità
 
-**Versione attuale: 0.7.3** (23/12/2026). Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+**Versione attuale: 0.7.4** (23/12/2026). Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 0.7.4 · 23/12/2026
+
+- Doppio clic sul nome del dominio per collegarti.
+- Se il collegamento non riesce, il motivo resta visibile.
+- Se la rubrica è stata ricominciata da vuota, puoi recuperare i siti di prima.
 
 ### 0.7.3 · 23/12/2026
 
@@ -138,11 +144,6 @@ In italiano, spagnolo e catalano. La scegli durante l'installazione e puoi cambi
 ### 0.7.2 · 22/12/2026
 
 - Puoi esportare un solo sito, o solo quelli che scegli, in un file cifrato da aprire con NuAnda SFTP Bridge o con Nexus su un altro computer.
-
-### 0.7.1 · 22/12/2026
-
-- Un clic sul numero della versione, in basso, cerca gli aggiornamenti.
-- Su Windows l'aggiornamento è più sicuro: se qualcosa lo blocca, resta la versione di prima.
 
 ## Hai trovato un errore o vuoi una funzione?
 

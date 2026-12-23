@@ -128,7 +128,12 @@ En español, catalán e italiano. Lo eliges al instalarlo y puedes cambiarlo des
 
 ## Novedades
 
-**Versión actual: 0.7.2** (22/12/2026). Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+**Versión actual: 0.7.3** (23/12/2026). Todas las versiones: [CHANGELOG.md](CHANGELOG.md).
+
+### 0.7.3 · 23/12/2026
+
+- En Mac los sitios siguen accesibles también después de las actualizaciones.
+- Si el Mac niega la clave, Nexus explica qué hacer y permite reintentarlo.
 
 ### 0.7.2 · 22/12/2026
 
@@ -138,12 +143,6 @@ En español, catalán e italiano. Lo eliges al instalarlo y puedes cambiarlo des
 
 - Haz clic en el número de versión, abajo, para buscar actualizaciones.
 - En Windows la actualización es más segura: si algo la bloquea, se conserva la versión anterior.
-
-### 0.7.0 · 22/12/2026
-
-- Nuevo menú superior con todas las funciones.
-- Los sitios recientes se vuelven a abrir con un clic.
-- Carpetas favoritas con tu propio título.
 
 ## ¿Has encontrado un error o quieres una función?
 

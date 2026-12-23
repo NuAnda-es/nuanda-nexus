@@ -128,7 +128,12 @@ In italiano, spagnolo e catalano. La scegli durante l'installazione e puoi cambi
 
 ## Novità
 
-**Versione attuale: 0.7.2** (22/12/2026). Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+**Versione attuale: 0.7.3** (23/12/2026). Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 0.7.3 · 23/12/2026
+
+- Su Mac i siti restano accessibili anche dopo gli aggiornamenti.
+- Se il Mac nega la chiave, Nexus spiega cosa fare e permette di riprovare.
 
 ### 0.7.2 · 22/12/2026
 
@@ -138,12 +143,6 @@ In italiano, spagnolo e catalano. La scegli durante l'installazione e puoi cambi
 
 - Un clic sul numero della versione, in basso, cerca gli aggiornamenti.
 - Su Windows l'aggiornamento è più sicuro: se qualcosa lo blocca, resta la versione di prima.
-
-### 0.7.0 · 22/12/2026
-
-- Nuovo menu in alto con tutte le funzioni.
-- I siti recenti si riaprono con un clic.
-- Cartelle preferite con il tuo titolo.
 
 ## Hai trovato un errore o vuoi una funzione?
 

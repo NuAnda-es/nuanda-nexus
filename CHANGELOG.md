@@ -1,5 +1,10 @@
 # Novedades de NuAnda Nexus
 
+## 0.7.3 · 23/12/2026
+
+- En Mac los sitios siguen accesibles también después de las actualizaciones.
+- Si el Mac niega la clave, Nexus explica qué hacer y permite reintentarlo.
+
 ## 0.7.2 · 22/12/2026
 
 - Puedes exportar un solo sitio, o solo los que elijas, en un archivo cifrado para abrirlo con NuAnda SFTP Bridge o con Nexus en otro ordenador.

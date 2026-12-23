@@ -128,7 +128,12 @@ En català, castellà i italià. El tries quan l'instal·les i el pots canviar d
 
 ## Novetats
 
-**Versió actual: 0.7.2** (22/12/2026). Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 0.7.3** (23/12/2026). Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 0.7.3 · 23/12/2026
+
+- Al Mac els llocs continuen accessibles també després de les actualitzacions.
+- Si el Mac nega la clau, Nexus explica què cal fer i permet tornar-ho a provar.
 
 ### 0.7.2 · 22/12/2026
 
@@ -138,12 +143,6 @@ En català, castellà i italià. El tries quan l'instal·les i el pots canviar d
 
 - Fes clic al número de versió, a baix, per cercar actualitzacions.
 - A Windows l'actualització és més segura: si alguna cosa la bloqueja, es conserva la versió anterior.
-
-### 0.7.0 · 22/12/2026
-
-- Nou menú superior amb totes les funcions.
-- Els llocs recents es tornen a obrir amb un clic.
-- Carpetes preferides amb el teu propi títol.
 
 ## Has trobat un error o vols una funció?
 
